@@ -69,7 +69,9 @@ structure:
 
 
 Drill4J/Drill4J - backend
+
 Drill4J/admin-ui - frontend
+
 Drill4J/browser-extension - extension
 
 
