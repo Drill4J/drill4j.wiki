@@ -108,11 +108,11 @@ https://github.com/Drill4J/Drill4J/blob/develop/README.md
 
 If you have any question, don't hesitate to contact:
 
-igor_kuzminykh@epam.com - The Creator
+Igor_Kuzminykh@epam.com - The Creator
 
-dzmitry_humianiuk@epam.com - Project supervisor
+Dzmitry_Humianiuk@epam.com - Project supervisor
 
-olga_danilova@epam.com - Project manager
+Olga_Danilova@epam.com - Project manager
 
 
 Sponsored by ![](https://user-images.githubusercontent.com/45354520/59716518-cd25ee00-921e-11e9-84f1-8eb42e7ad6bc.jpg)Licensed under [Apache license 2.0](https://www.apache.org/licenses/LICENSE-2.0)
