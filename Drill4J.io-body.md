@@ -31,7 +31,7 @@ Open CMD and enter commands:
 
 • cd <path_to_the_project_folder>\docker-compose
 
-                                                                                              •./gradlew --no-daemon cleanDistr :plugins:drill-coverage-plugin:buildToDistr :plugins:drill-exception-plugin:buildToDistr :drill-admin:jibDockerBuild
+•./gradlew --no-daemon cleanDistr :plugins:drill-coverage-plugin:buildToDistr :plugins:drill-exception-plugin:buildToDistr :drill-admin:jibDockerBuild
 
 • cd <path_to_the_project_folder>\drill-admin
 
