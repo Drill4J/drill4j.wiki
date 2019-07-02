@@ -12,19 +12,19 @@
 
 # COMMERCIAL SERVICES 
 
-##Support 
+## Support 
 
 Q&A sessions
 
-##Plugins customizing
+## Plugins customizing
 
 Setting up ready-made plugins for a project needs
 
-##Development of new plugins	
+## Development of new plugins	
 
 Analysis and development of the necessary new functionality 
 
-##Integration 	
+## Integration 	
 
 Connection of agents to a project
 
