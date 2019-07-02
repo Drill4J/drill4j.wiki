@@ -39,6 +39,7 @@ Open CMD and enter commands:
 
 Run Dril4J frontend
 Open CMD and enter commands:
+
 • git clone https://github.com/Drill4J/admin-ui.git 
 
 • cd <path_to_the_folder>\docker-compose
