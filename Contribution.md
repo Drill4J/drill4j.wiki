@@ -21,10 +21,10 @@ Drill4j has a dedicated team of server side and front-end developers, along with
 With collected respect, top contributors will be granted as gatekeepers, to be able to make commits without review. And review commits of other contributors.
 
 # Test
-We encourage using Test-Driven Development (TDD), so for every new feature or bug fix, please also implement unit or integration tests. For every of our active projects we have a CI build pipeline which build and test it. There is no chance to pass review if any of these tests fail
+We encourage using Test-Driven Development (TDD), so for every new feature or bug fix, please also implement unit or integration tests. For every of our active projects we have a CI build pipeline which build and test it. There is no chance to pass review if any of these tests fail.
 
-# This repository structure will help you understand which repository to refer to.
-
+# Repository structure
+This repository structure will help you understand which repository to refer to.
 ### Backend
 
 #### Jvm repositories
